@@ -1,0 +1,13 @@
+# Changes here will be overwritten by Copier. Do not edit manually.
+_commit: v0.3.5
+_src_path: gh:WoosterTech/simple-modern-uv
+copyright_year: '2026'
+license: MIT
+package_author_email: karlwooster@gmail.com
+package_author_name: Karl Wooster
+package_cli_name: windesk
+package_description: Capture and apply desktop layouts for different layouts
+package_env_prefix: WIN_DESKTOP_LAYOUT
+package_github_org: WoosterTech
+package_module: win_desktop_layout
+package_name: win-desktop-layout
